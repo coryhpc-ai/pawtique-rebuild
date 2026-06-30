@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<!-- saved from url=(1150)https://www.mymobileapp.online/WixWorker?pageId=masterPage&compId=tpaWorker_10&viewerCompId=tpaWorker_10&siteRevision=1323&viewMode=site&deviceType=desktop&locale=en&tz=Europe%2FLondon&regionalLanguage=en&endpointType=worker&instance=pkdk78jBIYip502jGf3rA1S77JfjX2J_mPrWHDeitzU.eyJpbnN0YW5jZUlkIjoiMTlkZTM2NjItNDIwMi00YmJiLTg5Y2UtZmM4YTk1ODFmMGNlIiwiYXBwRGVmSWQiOiIxNDE3ZmQyNy0zN2ZhLTc5NzItNmRhMy05ZmYxNWY0NzM0MGEiLCJzaWduRGF0ZSI6IjIwMjYtMDYtMzBUMTA6MTU6MTkuNTM0WiIsImRlbW9Nb2RlIjpmYWxzZSwiYWlkIjoiYTgwMzFkZDktMTZlNi00ZTdjLTkyNDUtMjIwYWEzMWM0ZmVmIiwic2l0ZU93bmVySWQiOiI3YzcxN2FjMi1iZjcwLTRlMTgtOWM3Mi1lMDRlMDNmZGY4YzIiLCJicyI6Im1aSmZfRGY3eFFfOFRxTWk5UE1hUzM5aUlBbE1wVllBT3liRjFNZU9ZMkUiLCJzY2QiOiIyMDE2LTAzLTA1VDA3OjQ4OjAyLjQwMVoifQ&currency=GBP&currentCurrency=GBP&commonConfig=%7B%22brand%22%3A%22wix%22%2C%22host%22%3A%22VIEWER%22%2C%22bsi%22%3A%22b09ce528-4fc6-4033-9ff4-2fd51dd19048%7C1%22%2C%22siteRevision%22%3A%221323%22%2C%22renderingFlow%22%3A%22NONE%22%2C%22language%22%3A%22en%22%2C%22locale%22%3A%22en-gb%22%2C%22BSI%22%3A%22b09ce528-4fc6-4033-9ff4-2fd51dd19048%7C1%22%7D&currentRoute=.%2Fgallery&vsi=4042e274-9c70-48a7-9948-a9ad10f82c37 -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title></title>
+    <script src="./jquery-3.3.1.min.js" integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8=" crossorigin="anonymous"></script>
+<style wix-style="">.Title{ font:normal normal bold 72px/1.1em play,sans-serif; } .Menu{ font:normal normal bold 14px/1.1em play,sans-serif; } .Page-title{ font:normal normal normal 40px/1.1em play,sans-serif; } .Heading-XL{ font:normal normal normal 60px/1.1em play,sans-serif; } .Heading-L{ font:normal normal normal 40px/1.3em play,sans-serif; } .Heading-M{ font:normal normal normal 34px/1.2em impact,impact-w01-2010,sans-serif; } .Heading-S{ font:normal normal normal 19px/1.3em play,sans-serif; } .Body-L{ font:normal normal normal 16px/1.3em open sans,sans-serif; } .Body-M{ font:normal normal normal 13px/1.3em open sans,sans-serif; } .Body-S{ font:normal normal normal 12px/1.3em open sans,sans-serif; } .Body-XS{ font:normal normal normal 10px/1.3em open sans,sans-serif; } }</style><link type="text/css" rel="stylesheet" href="./fonts.hz267ac7fkkfb3a18o8z.css"><link type="text/css" rel="stylesheet" href="./wixMadefor.j95mkaziqjnrn77aekr8.css"><link type="text/css" rel="stylesheet" href="./google.i6q038anl30o3b4lfbu6.css"><style>:focus {
+    outline: none;
+}
+
+.js-focus-visible .focus-visible:focus,
+.js-focus-visible .focus-visible:focus ~ .wixSdkShowFocusOnSibling
+{
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.9), 0 0 1px 2px #3899EC;
+}
+</style><script src="./focus-visible.min.js" id="dynamic_script_FOCUS_VISIBLE"></script></head>
+<body class="js-focus-visible">
+    <script type="text/javascript">
+        $(document).ready(function () {
+            if (typeof Wix != 'undefined') {
+                setPublishedListener();
+            } else {
+                $.ajax({
+                    type: 'GET', url: 'https://static.parastorage.com/services/js-sdk/1.425.0/js/wix.min.js',
+                    dataType: 'script',
+                    async: true,
+                    complete: function (jqXHR, textStatus) {
+                        setPublishedListener();
+                    },
+                    error: function (xhr, textStatus, errorThrown) {
+                        window.gotMenuForMma = false;
+                    }
+                });
+            }
+        });
+
+        function setPublishedListener() {
+            Wix.Worker.addEventListener(Wix.Events.SITE_PUBLISHED, function (page) {
+                saveMenu();
+            });
+        }
+
+        function saveMenu() {
+            var url = 'https://www.mymobileapp.online/WixWorker/SaveMenu' + window.location.search;
+            
+            Wix.Worker.getSiteMap(function (sitePages) {
+                $.ajax({
+                    type: 'POST',
+                    url: url,
+                    data: JSON.stringify(sitePages),
+                    accept: "application/json",
+                    async: true,
+                    complete: function (jqXHR, textStatus) {
+                        window.gotMenuForMma = true;
+                    },
+                    error: function (xhr, textStatus, errorThrown) {
+                       window.gotMenuForMma = false;
+                       console('Could not publish menu to My Mobile App');
+                    }
+                });
+            });
+
+        }
+      
+    </script>
+
+
+</body></html>

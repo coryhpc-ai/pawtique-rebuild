@@ -1,0 +1,112 @@
+/* ================================================================
+   BLOG PAGE
+================================================================ */
+
+.blog-section {
+  padding-block: var(--space-12) var(--space-16);
+  background: var(--clr-cream);
+}
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+@media (min-width: 640px) {
+  .blog-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 960px) {
+  .blog-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* ── Card ── */
+.blog-card {
+  background: #fff;
+  border: 1px solid var(--clr-sand-mid);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow var(--transition-fast), transform var(--transition-fast);
+}
+.blog-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.blog-card-img {
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  background: var(--clr-sand);
+}
+.blog-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 600ms ease;
+}
+.blog-card:hover .blog-card-img img {
+  transform: scale(1.04);
+}
+
+.blog-card-body {
+  padding: var(--space-4) var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  flex: 1;
+}
+
+.blog-meta {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--clr-stone);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0;
+}
+
+.blog-card-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.1rem, 2vw, 1.35rem);
+  font-weight: 500;
+  color: var(--clr-ink);
+  line-height: 1.3;
+  margin: 0;
+}
+
+.blog-card-excerpt {
+  font-size: 0.9rem;
+  color: #5a5a5a;
+  line-height: 1.7;
+  margin: 0;
+  flex: 1;
+}
+
+.blog-card-link {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--clr-stone);
+  margin-top: var(--space-1);
+  font-style: italic;
+}
+
+/* ── Social follow ── */
+.blog-follow-prompt {
+  margin-top: var(--space-10);
+  padding: var(--space-5) var(--space-6);
+  background: var(--clr-sand);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--clr-sand-mid);
+  text-align: center;
+  font-size: 1rem;
+  color: var(--clr-charcoal);
+}
+.blog-follow-prompt a {
+  color: var(--clr-rose);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}

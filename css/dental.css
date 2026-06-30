@@ -1,0 +1,191 @@
+/* ================================================================
+   DENTAL CARE PAGE
+================================================================ */
+
+/* ── Intro ── */
+.dental-intro {
+  padding-block: var(--space-14) var(--space-16);
+  background: var(--clr-cream);
+}
+
+.dental-intro-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-10);
+  align-items: start;
+}
+@media (min-width: 800px) {
+  .dental-intro-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.dental-intro-text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+.dental-intro-text h2 {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  color: var(--clr-ink);
+}
+.dental-intro-text p {
+  font-size: 1rem;
+  color: #5a5a5a;
+  line-height: 1.75;
+}
+.dental-intro-text h3 {
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--clr-stone);
+  margin-bottom: 0.5rem;
+}
+
+.dental-benefits {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+.dental-benefits li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.9375rem;
+  color: var(--clr-charcoal);
+}
+.dental-benefits li svg { color: var(--clr-rose); flex-shrink: 0; }
+
+.dental-intro-images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+}
+.dental-figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.dental-figure img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  display: block;
+}
+.dental-figure figcaption {
+  font-size: 0.8rem;
+  color: var(--clr-stone);
+  text-align: center;
+}
+
+/* ── How it works ── */
+.dental-how {
+  padding-block: var(--space-14);
+  background: var(--clr-sand);
+  border-top: 1px solid var(--clr-sand-mid);
+}
+
+.dental-steps {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  counter-reset: steps;
+}
+.dental-steps li {
+  display: flex;
+  gap: var(--space-4);
+  align-items: flex-start;
+}
+.step-num {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--clr-rose);
+  color: #fff;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.dental-steps li strong {
+  display: block;
+  font-size: 1.0625rem;
+  color: var(--clr-ink);
+  margin-bottom: 0.3rem;
+}
+.dental-steps li p {
+  font-size: 0.9375rem;
+  color: #5a5a5a;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* ── Pricing ── */
+.dental-pricing {
+  padding-block: var(--space-14);
+  background: var(--clr-cream);
+}
+
+.dental-price-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  background: #fff;
+  border: 1px solid var(--clr-sand-mid);
+  border-radius: var(--radius-xl);
+  padding: var(--space-5) var(--space-6);
+  margin-bottom: var(--space-3);
+}
+.dental-price-name {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--clr-ink);
+  margin: 0 0 0.25rem;
+}
+.dental-price-desc {
+  font-size: 0.9rem;
+  color: #5a5a5a;
+  margin: 0;
+  max-width: 50ch;
+}
+.dental-price-amount {
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  font-weight: 500;
+  color: var(--clr-rose);
+  white-space: nowrap;
+}
+.dental-price-note {
+  font-size: 0.875rem;
+  color: #6a6a6a;
+  margin-bottom: var(--space-5);
+}
+.dental-price-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+/* ── FAQ ── */
+.dental-faq {
+  padding-block: var(--space-14);
+  background: var(--clr-sand);
+  border-top: 1px solid var(--clr-sand-mid);
+}

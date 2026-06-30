@@ -1,0 +1,198 @@
+/* ================================================================
+   CONTACT PAGE
+================================================================ */
+
+.contact-page {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-12);
+  padding-block: var(--space-12) var(--space-16);
+  align-items: start;
+}
+@media (min-width: 800px) {
+  .contact-page {
+    grid-template-columns: 1fr 260px;
+    gap: var(--space-12);
+  }
+}
+
+/* ── Left column ── */
+.contact-left {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.contact-heading {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 400;
+  color: var(--clr-ink);
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+/* ── Business details ── */
+.biz-details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.biz-name {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--clr-ink);
+  margin: 0 0 0.25rem;
+}
+
+.biz-info {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.biz-info li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-size: 0.9375rem;
+  color: var(--clr-charcoal);
+  line-height: 1.5;
+}
+.biz-info li svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--clr-rose);
+}
+.biz-info a {
+  color: inherit;
+  text-decoration: none;
+}
+.biz-info a:hover {
+  color: var(--clr-rose);
+  text-decoration: underline;
+}
+.biz-info address {
+  font-style: normal;
+}
+
+/* ── Map ── */
+.contact-map {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+.contact-map iframe {
+  display: block;
+}
+
+.map-open-link {
+  display: inline-block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--clr-rose);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.map-open-link:hover {
+  color: var(--clr-rose-hover);
+}
+
+/* ── Location description ── */
+.location-description {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.location-description p {
+  font-size: 0.9375rem;
+  color: #5a5a5a;
+  line-height: 1.7;
+  margin: 0;
+}
+.parking-note {
+  font-weight: 600;
+  color: #c0392b !important;
+}
+
+/* ── Right column ── */
+.contact-right {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  position: sticky;
+  top: calc(var(--header-h) + var(--space-4));
+}
+
+.follow-heading {
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 400;
+  color: var(--clr-ink);
+  margin: 0;
+}
+
+/* ── Social list ── */
+.social-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--clr-charcoal);
+  text-decoration: none;
+  padding: 0.6rem 0.5rem;
+  border-radius: var(--radius-md);
+  transition: color var(--transition-fast), background var(--transition-fast);
+}
+.social-link:hover {
+  color: var(--clr-rose);
+  background: var(--clr-rose-light);
+}
+
+.social-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--clr-sand);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--clr-ink);
+  transition: background var(--transition-fast), color var(--transition-fast);
+}
+.social-link:hover .social-icon {
+  background: var(--clr-rose-light);
+  color: var(--clr-rose);
+}
+
+/* ── Book CTA in sidebar ── */
+.contact-book-cta {
+  padding: var(--space-4);
+  background: var(--clr-sand);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--clr-sand-mid);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.contact-book-cta p {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  color: var(--clr-ink);
+  margin: 0;
+}

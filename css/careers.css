@@ -1,0 +1,100 @@
+/* ================================================================
+   CAREERS PAGE
+================================================================ */
+
+.careers-section {
+  padding-block: var(--space-14) var(--space-16);
+  background: var(--clr-cream);
+}
+
+.careers-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-10);
+  align-items: start;
+}
+@media (min-width: 800px) {
+  .careers-grid {
+    grid-template-columns: 1fr 360px;
+  }
+}
+
+.careers-text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+.careers-text h2 {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  color: var(--clr-ink);
+}
+.careers-text h3 {
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--clr-stone);
+  margin-bottom: 0.25rem;
+}
+.careers-text p {
+  font-size: 1rem;
+  color: #5a5a5a;
+  line-height: 1.75;
+  margin: 0;
+}
+
+.careers-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+.careers-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.9375rem;
+  color: var(--clr-charcoal);
+}
+.careers-list svg { color: var(--clr-rose); flex-shrink: 0; }
+
+.careers-cta-block {
+  padding: var(--space-5);
+  background: var(--clr-sand);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--clr-sand-mid);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.careers-cta-block h3 {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--clr-ink);
+  text-transform: none;
+  letter-spacing: 0;
+  margin: 0;
+}
+.careers-email {
+  display: inline-block;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--clr-rose);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.careers-images { position: sticky; top: calc(var(--header-h) + var(--space-4)); }
+.careers-photo {
+  width: 100%;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+  display: block;
+  object-fit: cover;
+  aspect-ratio: 4 / 5;
+  object-position: center top;
+}

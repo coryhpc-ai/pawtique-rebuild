@@ -1,0 +1,125 @@
+/* ================================================================
+   GALLERY PAGE
+================================================================ */
+
+.gallery-section {
+  padding-block: var(--space-10) var(--space-12);
+  background: var(--clr-cream);
+}
+.gallery-section--alt {
+  background: var(--clr-sand);
+}
+
+.gallery-section-header {
+  margin-bottom: var(--space-6);
+}
+.gallery-section-header h2 {
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  color: var(--clr-ink);
+  margin-bottom: 0.3rem;
+}
+.gallery-section-header p {
+  font-size: 0.9375rem;
+  color: #5a5a5a;
+}
+
+/* ── Masonry via CSS columns ── */
+.masonry-grid {
+  columns: 2;
+  column-gap: 10px;
+}
+@media (min-width: 640px) { .masonry-grid { columns: 3; } }
+@media (min-width: 900px) { .masonry-grid { columns: 4; column-gap: 12px; } }
+
+.masonry-grid li {
+  break-inside: avoid;
+  margin-bottom: 10px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--clr-sand);
+  position: relative;
+}
+@media (min-width: 900px) { .masonry-grid li { margin-bottom: 12px; } }
+
+.masonry-grid li img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 500ms ease;
+}
+.masonry-grid li:hover img {
+  transform: scale(1.03);
+}
+
+/* ── Before & after — wide single image ── */
+.ba-wrap {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  max-width: 860px;
+}
+.ba-wrap img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ── Dental pair ── */
+.dental-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  max-width: 680px;
+}
+@media (min-width: 600px) { .dental-pair { gap: 16px; } }
+
+.dental-pair-item {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+.dental-pair-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.fg-label {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  background: rgba(10, 28, 42, 0.82);
+  color: #fff;
+  font-family: var(--font-sans);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.55rem;
+  border-radius: var(--radius-sm);
+  pointer-events: none;
+}
+
+/* ── Salon grid — 2×2 or 3 col ── */
+.salon-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+@media (min-width: 600px) { .salon-grid { grid-template-columns: repeat(3, 1fr); gap: 12px; } }
+@media (min-width: 900px) { .salon-grid { grid-template-columns: repeat(4, 1fr); } }
+
+.salon-grid li {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  aspect-ratio: 1;
+  background: var(--clr-sand);
+}
+.salon-grid li img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 500ms ease;
+}
+.salon-grid li:hover img { transform: scale(1.04); }

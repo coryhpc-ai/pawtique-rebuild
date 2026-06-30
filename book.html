@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book an Appointment | Pawtique Dog Grooming Ipswich</title>
+  <meta name="description" content="Book your dog's grooming appointment online at Pawtique in Ipswich. Quick and easy — pick a service, choose a date, and we'll confirm within the hour." />
+  <link rel="canonical" href="https://www.pawtique.co.uk/book.html" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <div class="utility-bar" role="complementary" aria-label="Quick links">
+    <div class="utility-bar-inner">
+      <a href="mailto:info@pawtique.co.uk">Email us</a>
+      <span class="utility-bar-sep" aria-hidden="true">|</span>
+      <a href="tel:+447789535800">Phone us</a>
+      <span class="utility-bar-sep" aria-hidden="true">|</span>
+      <a href="/contact.html">Find us</a>
+      <span class="utility-bar-sep" aria-hidden="true">|</span>
+      <a href="https://booking.moego.pet/ol/landing?name=PawtiquePetGrooming" target="_blank" rel="noopener noreferrer">Book</a>
+    </div>
+  </div>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="/" class="site-logo" aria-label="Pawtique – return to homepage">
+        <img src="images/logo.avif" alt="Pawtique" class="logo-img" width="120" height="40" />
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul role="list">
+          <li><a href="/#services">Services</a></li>
+          <li><a href="/prices.html">Prices</a></li>
+          <li><a href="/team.html">Our Team</a></li>
+          <li><a href="/gallery.html">Gallery</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+          <li><a href="/blog.html">Blog</a></li>
+        </ul>
+      </nav>
+      <a href="/book.html" class="btn btn-primary btn-sm header-cta" aria-current="page">Book Online</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+      <nav aria-label="Mobile navigation">
+        <ul role="list">
+          <li><a href="/#services">Services</a></li>
+          <li><a href="/prices.html">Prices</a></li>
+          <li><a href="/team.html">Our Team</a></li>
+          <li><a href="/gallery.html">Gallery</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+          <li><a href="/book.html" class="btn btn-primary btn-full mobile-book-btn">Book Online</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">›</span>
+          <span aria-current="page">Book Online</span>
+        </nav>
+        <h1>Book an Appointment</h1>
+        <p>Fill in the form below and we'll confirm your booking within the hour. Not sure which service you need? <a href="/prices.html" style="color:var(--clr-rose)">Browse our services and prices</a>.</p>
+      </div>
+    </section>
+
+    <div class="container" style="padding-block: var(--space-12);">
+      <div style="display:grid; grid-template-columns: 1fr; gap: var(--space-8); max-width:900px;">
+
+        <!-- Booking Form -->
+        <section aria-labelledby="form-heading">
+          <h2 id="form-heading" style="margin-bottom: var(--space-4);">Your details</h2>
+
+          <!--
+            INTEGRATION NOTE:
+            Replace this form with your booking system embed:
+            - Timely (timely.com) — popular UK salon booking
+            - Pawfinity — grooming-specific
+            - Square Appointments — free tier available
+            - Or a direct Calendly embed for simplicity
+
+            Example Timely embed: <iframe src="https://timely.app.link/..." ...></iframe>
+          -->
+
+          <form class="contact-form" action="#" method="POST" novalidate aria-describedby="form-notice">
+
+            <div class="notice notice--info" id="form-notice">
+              <span>ℹ</span>
+              <span>We'll call to confirm your appointment and discuss any specific requirements for your dog.</span>
+            </div>
+
+            <div style="display:grid; grid-template-columns: 1fr 1fr; gap: var(--space-3);">
+              <div class="form-group">
+                <label for="owner-name">Your name <span aria-hidden="true">*</span></label>
+                <input type="text" id="owner-name" name="owner_name" required autocomplete="name" placeholder="Jane Smith" />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone number <span aria-hidden="true">*</span></label>
+                <input type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="07700 000 000" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email address <span aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" required autocomplete="email" placeholder="jane@example.com" />
+            </div>
+
+            <fieldset style="border:none; padding:0; margin:0; display:flex; flex-direction:column; gap: var(--space-3);">
+              <legend style="font-size:0.875rem; font-weight:500; margin-bottom:var(--space-1);">Your dog</legend>
+
+              <div style="display:grid; grid-template-columns: 1fr 1fr; gap: var(--space-3);">
+                <div class="form-group">
+                  <label for="dog-name">Dog's name <span aria-hidden="true">*</span></label>
+                  <input type="text" id="dog-name" name="dog_name" required placeholder="Biscuit" />
+                </div>
+                <div class="form-group">
+                  <label for="breed">Breed <span aria-hidden="true">*</span></label>
+                  <input type="text" id="breed" name="breed" required placeholder="Cockapoo" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="service">Service required <span aria-hidden="true">*</span></label>
+                <select id="service" name="service" required>
+                  <option value="" disabled selected>Select a service…</option>
+                  <option value="full-groom">Full Groom</option>
+                  <option value="bath-dry">Bath &amp; Dry</option>
+                  <option value="hand-stripping">Hand Stripping</option>
+                  <option value="puppy-intro">Puppy Introduction</option>
+                  <option value="dentalcare">Ultrasonic Dentalcare</option>
+                  <option value="other">Not sure — please advise</option>
+                </select>
+              </div>
+            </fieldset>
+
+            <div class="form-group">
+              <label for="preferred-date">Preferred date</label>
+              <input type="date" id="preferred-date" name="preferred_date" min="" />
+            </div>
+
+            <div class="form-group">
+              <label for="notes">Anything we should know?</label>
+              <textarea id="notes" name="notes" placeholder="e.g. anxious around other dogs, skin sensitivities, last groomed 8 weeks ago…"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg" style="width:100%">
+              Request Appointment
+            </button>
+
+            <p style="font-size:0.8125rem; color:var(--clr-stone); max-width:none;">
+              By submitting this form you agree to our <a href="/privacy.html" style="color:var(--clr-rose)">Privacy Policy</a>. We'll never share your details with third parties.
+            </p>
+          </form>
+        </section>
+
+        <!-- Sidebar info -->
+        <aside aria-label="Booking information" style="display:flex; flex-direction:column; gap: var(--space-4);">
+
+          <div style="background: var(--clr-sand); border-radius: var(--radius-lg); padding: var(--space-4);">
+            <h3 style="margin-bottom: var(--space-2);">Opening hours</h3>
+            <dl class="footer-hours" style="color: var(--clr-charcoal);">
+              <dt>Tue – Fri</dt><dd>9:00am – 5:00pm</dd>
+              <dt>Saturday</dt><dd>9:00am – 3:00pm</dd>
+              <dt>Sun – Mon</dt><dd>Closed</dd>
+            </dl>
+          </div>
+
+          <div style="background: var(--clr-rose-light); border-radius: var(--radius-lg); padding: var(--space-4);">
+            <h3 style="margin-bottom: var(--space-2);">Prefer to call?</h3>
+            <p style="font-size:0.9375rem; color:#5a5a5a;">Give us a ring and we'll find a slot that works for you.</p>
+            <a href="tel:+441473000000" class="btn btn-primary btn-md" style="margin-top: var(--space-3);">01473 000 000</a>
+          </div>
+
+          <div style="background:#fff; border: 1px solid var(--clr-sand-mid); border-radius: var(--radius-lg); padding: var(--space-4);">
+            <h3 style="margin-bottom: var(--space-2);">Cancellation policy</h3>
+            <p style="font-size:0.9375rem; color:#5a5a5a;">We ask for 24 hours' notice to cancel or rearrange. Late cancellations may incur a 50% charge to cover the groomer's time.</p>
+          </div>
+
+        </aside>
+
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="site-logo"><img src="images/logo.avif" alt="Pawtique" class="logo-img" width="120" height="40" /></a>
+        <p>Premium dog grooming in Ipswich, Suffolk.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer services"><h3>Services</h3><ul role="list"><li><a href="/prices.html#full-groom">Full Groom</a></li><li><a href="/prices.html#hand-stripping">Hand Stripping</a></li><li><a href="/dentalcare.html">Ultrasonic Dentalcare</a></li><li><a href="/prices.html#puppy">Puppy Introduction</a></li></ul></nav>
+      <nav class="footer-nav" aria-label="Salon nav"><h3>Salon</h3><ul role="list"><li><a href="/team.html">Our Team</a></li><li><a href="/gallery.html">Gallery</a></li><li><a href="/contact.html">Contact</a></li></ul></nav>
+      <div class="footer-contact"><h3>Visit us</h3><address><p>Ipswich, Suffolk</p><p><a href="tel:+441473000000">01473 000 000</a></p></address></div>
+    </div>
+    <div class="footer-bottom"><div class="container"><p>&copy; <span id="year"></span> Pawtique.</p><nav aria-label="Legal"><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></nav></div></div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script>
+    // Set date input minimum to today
+    document.getElementById('preferred-date').min = new Date().toISOString().split('T')[0];
+  </script>
+</body>
+</html>

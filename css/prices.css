@@ -1,0 +1,308 @@
+/* ================================================================
+   PRICES PAGE — layout and components
+================================================================ */
+
+/* ── Jump nav ── */
+.prices-jumpnav {
+  background: var(--clr-sand);
+  border-bottom: 1px solid var(--clr-sand-mid);
+  padding-block: var(--space-2);
+  position: sticky;
+  top: var(--header-h);
+  z-index: 90;
+}
+.prices-jumpnav ul {
+  display: flex;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  align-items: center;
+}
+.prices-jumpnav a {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--clr-charcoal);
+  padding: 0.25rem 0;
+  border-bottom: 2px solid transparent;
+  transition: color var(--transition-fast), border-color var(--transition-fast);
+}
+.prices-jumpnav a:hover {
+  color: var(--clr-rose);
+  border-color: var(--clr-rose);
+}
+
+/* ── Page container ── */
+.prices-page {
+  padding-block: var(--space-12) var(--space-16);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+}
+
+/* ── Section headers ── */
+.prices-section-header {
+  margin-bottom: var(--space-8);
+}
+.prices-section-header h2 {
+  margin-bottom: var(--space-2);
+}
+.section-lead {
+  color: #5a5a5a;
+  font-size: 1rem;
+  max-width: 60ch;
+}
+.section-lead a { color: var(--clr-rose); text-decoration: underline; }
+
+/* ── Service block (groom + table) ── */
+.service-block {
+  margin-bottom: var(--space-8);
+  padding: var(--space-4);
+  border: 1px solid var(--clr-sand-mid);
+  border-radius: var(--radius-lg);
+  background: #fff;
+}
+.service-block--highlight {
+  border-color: var(--clr-rose);
+  background: var(--clr-rose-light);
+}
+.service-block-intro {
+  margin-bottom: var(--space-4);
+}
+.service-block-intro h3 {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-1);
+}
+.service-block-intro p {
+  color: #5a5a5a;
+  font-size: 0.9375rem;
+}
+
+.tag {
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: var(--clr-rose);
+  color: #fff;
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-full);
+  vertical-align: middle;
+}
+
+.table-wrap { overflow-x: auto; }
+
+/* ── Flat price row (puppy) ── */
+.flat-price-row {
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+.flat-price-card {
+  background: var(--clr-rose);
+  color: #fff;
+  border-radius: var(--radius-md);
+  padding: var(--space-2) var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 160px;
+}
+.flat-price-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  opacity: .8;
+}
+.flat-price-amount {
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+/* ── Treatment cards ── */
+.treatment-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
+  gap: var(--space-3);
+}
+.treatment-cards--three {
+  grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
+}
+
+.treatment-card {
+  background: #fff;
+  border: 1px solid var(--clr-sand-mid);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: box-shadow var(--transition-base), transform var(--transition-base);
+}
+.treatment-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+.treatment-card-body {
+  padding: var(--space-4);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.treatment-card-body h3 {
+  font-size: 1.2rem;
+  color: var(--clr-ink);
+}
+.treatment-card-body p {
+  font-size: 0.9375rem;
+  color: #5a5a5a;
+  line-height: 1.65;
+}
+.treatment-note {
+  font-size: 0.8125rem !important;
+  color: #8a6d1f !important;
+  background: #fef9ec;
+  border: 1px solid #f0dea0;
+  border-radius: var(--radius-sm);
+  padding: 0.35rem 0.6rem;
+}
+.treatment-card-footer {
+  padding: var(--space-2) var(--space-4);
+  background: var(--clr-sand);
+  border-top: 1px solid var(--clr-sand-mid);
+}
+.treatment-price {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: var(--clr-rose);
+}
+.treatment-price small {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  color: var(--clr-stone);
+  font-weight: 400;
+  display: block;
+  line-height: 1.2;
+}
+
+/* ── Spa Package card ── */
+.spa-package-card {
+  background: var(--clr-ink);
+  border-radius: var(--radius-xl);
+  padding: var(--space-8);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+  color: rgba(255,255,255,.85);
+}
+@media (min-width: 700px) {
+  .spa-package-card {
+    grid-template-columns: 1fr auto;
+    align-items: start;
+  }
+}
+
+.spa-package-card .section-eyebrow { color: var(--clr-sand-mid); }
+.spa-package-card h2 { color: #fff; margin-bottom: var(--space-2); }
+
+.spa-intro {
+  font-size: 1.0625rem;
+  color: rgba(255,255,255,.75);
+  margin-bottom: var(--space-4);
+  max-width: 55ch;
+}
+
+.spa-includes-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,.45);
+  margin-bottom: var(--space-2);
+  max-width: none;
+}
+
+.spa-includes {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: var(--space-4);
+}
+.spa-includes li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9375rem;
+  color: rgba(255,255,255,.8);
+}
+.spa-includes li::before {
+  content: '✓';
+  color: var(--clr-sand-mid);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.spa-note {
+  font-size: 0.875rem;
+  color: rgba(255,255,255,.5);
+  font-style: italic;
+  margin-bottom: var(--space-4);
+  max-width: 48ch;
+}
+
+.spa-package-price {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4) var(--space-5);
+  min-width: 180px;
+  flex-shrink: 0;
+}
+@media (min-width: 700px) {
+  .spa-package-price { align-items: center; text-align: center; }
+}
+.spa-price-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,.4);
+}
+.spa-price-amount {
+  font-family: var(--font-serif);
+  font-size: 2.5rem;
+  font-weight: 500;
+  color: #fff;
+  line-height: 1;
+}
+.spa-price-note {
+  font-size: 0.8rem;
+  color: rgba(255,255,255,.4);
+}
+
+/* ── Bottom CTA ── */
+.prices-cta {
+  text-align: center;
+  padding: var(--space-12) var(--space-4);
+  border-top: 1px solid var(--clr-sand-mid);
+}
+.prices-cta h2 { margin-bottom: var(--space-2); }
+.prices-cta p {
+  color: #5a5a5a;
+  margin-inline: auto;
+  margin-bottom: var(--space-4);
+}
+.prices-cta > div { justify-content: center; }
